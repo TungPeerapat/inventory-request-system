@@ -1,0 +1,46 @@
+# ==========================================
+# .gitignore for Inventory Request System
+# Covers .NET 10 (C#) and Node.js (Vue 3)
+# ==========================================
+
+# --- .NET / C# ignores ---
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.dbmdl
+*.jfm
+[Tt]est[Rr]esults/
+[Dd]ebug/
+[Rr]elease/
+
+# --- Node.js / Vue 3 ignores ---
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+.eslintcache
+.parcel-cache
+.cache/
+.vuepress/dist
+
+# --- OS/IDE files ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# --- Agentic AI files ---
+.agents/
+skills-lock.json

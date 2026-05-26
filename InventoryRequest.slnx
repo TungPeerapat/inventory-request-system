@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="InventoryRequest.API/InventoryRequest.API.csproj" />
+  <Project Path="InventoryRequest.Tests/InventoryRequest.Tests.csproj" />
+</Solution>
